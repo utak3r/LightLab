@@ -1,0 +1,16 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "CMake: deploy",
+            "type": "cmake",
+            "command": "build",
+            "targets": [
+                "deploy"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "detail": "Build and deploy LightLab (binary, shaders, and Qt runtime)"
+        }
+    ]
+}
